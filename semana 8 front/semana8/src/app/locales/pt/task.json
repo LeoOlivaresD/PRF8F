@@ -1,0 +1,40 @@
+{
+  "title": "Lista de Tarefas",
+  "createTitle": "Criar Nova Tarefa",
+  "editTitle": "Editar Tarefa",
+  "label": {
+    "responsible": "Nome do Responsável",
+    "description": "Descrição da Tarefa",
+    "email": "Endereço de E-mail",
+    "deadline": "Prazo",
+    "executed": "Executada",
+    "responsiblePrefix": "Responsável:",
+    "emailPrefix": "E-mail:",
+    "deadlinePrefix": "Prazo:"
+  },
+  "placeholder": {
+    "enterName": "Digite o nome do responsável",
+    "enterDescription": "Descreva a tarefa a ser realizada",
+    "enterEmail": "exemplo@email.com",
+    "selectDate": "Selecione uma data"
+  },
+  "status": {
+    "pending": "Pendente",
+    "completed": "Executada",
+    "saving": "Salvando..."
+  },
+  "message": {
+    "noTasks": "Não há tarefas disponíveis.",
+    "loading": "Carregando tarefas...",
+    "taskCreated": "Tarefa criada com sucesso",
+    "taskUpdated": "Tarefa atualizada com sucesso",
+    "taskDeleted": "Tarefa excluída com sucesso"
+  },
+  "error": {
+    "responsibleRequired": "Nome do responsável é obrigatório",
+    "descriptionRequired": "Descrição da tarefa é obrigatória",
+    "invalidEmail": "E-mail inválido",
+    "deadlineRequired": "Prazo é obrigatório",
+    "futureDate": "O prazo deve ser futuro."
+  }
+}

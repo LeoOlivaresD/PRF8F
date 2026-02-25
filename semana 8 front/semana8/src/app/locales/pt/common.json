@@ -1,0 +1,18 @@
+{
+  "title": "Gerenciamento de Tarefas",
+  "button": {
+    "create": "Criar",
+    "edit": "Editar",
+    "delete": "Excluir",
+    "cancel": "Cancelar",
+    "save": "Salvar",
+    "newTask": "Nova Tarefa",
+    "update": "Atualizar"
+  },
+  "error": {
+    "required": "Este campo é obrigatório",
+    "invalidEmail": "O e-mail não é válido",
+    "futureDate": "A data deve ser futura",
+    "generic": "Ocorreu um erro. Por favor, tente novamente."
+  }
+}
